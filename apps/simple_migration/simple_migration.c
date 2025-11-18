@@ -88,7 +88,7 @@ int main(int argc, char **argv) {
    * socket anymore. Don't use it!
    */
 
-  int new_sock = tcp_repair_deserialize_from_mem(buf);
+  int new_sock = tcp_repair_deserialize_from_mem(buf, &buf_size);
   if (new_sock < 0) {
     die("tcp_repair_deserialize_from_mem");
   }
